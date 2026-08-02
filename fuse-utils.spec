@@ -1,14 +1,14 @@
-%define		libspectrum_ver	1.6.1
+%define		libspectrum_ver	1.6.3
 Summary:	Fuse utilities
 Summary(pl.UTF-8):	Programy użytkowe do fuse'a
 Name:		fuse-utils
-Version:	1.4.5
+Version:	1.4.6
 Release:	1
 License:	GPL v2+
 Group:		Applications/Emulators
-Source0:	http://downloads.sourceforge.net/fuse-emulator/%{name}-%{version}.tar.gz
-# Source0-md5:	f1dec98c213408de1ee6ade5037b33cc
-URL:		http://fuse-emulator.sourceforge.net/
+Source0:	https://downloads.sourceforge.net/fuse-emulator/%{name}-%{version}.tar.gz
+# Source0-md5:	c944806dc8b7e638e99bb53540865286
+URL:		https://fuse-emulator.sourceforge.net/
 BuildRequires:	audiofile-devel >= 0.2.3
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake >= 1:1.11
