@@ -1,13 +1,13 @@
-%define		libspectrum_ver	1.6.4
+%define		libspectrum_ver	1.7.0
 Summary:	Fuse utilities
 Summary(pl.UTF-8):	Programy użytkowe do fuse'a
 Name:		fuse-utils
-Version:	1.4.7
+Version:	1.5.0
 Release:	1
 License:	GPL v2+
 Group:		Applications/Emulators
 Source0:	https://downloads.sourceforge.net/fuse-emulator/%{name}-%{version}.tar.gz
-# Source0-md5:	abcd2ce1fa17ceac8e507a5be113b904
+# Source0-md5:	fd002bb0b4a90abd2cf197df968b891e
 URL:		https://fuse-emulator.sourceforge.net/
 BuildRequires:	audiofile-devel >= 0.2.3
 BuildRequires:	autoconf >= 2.50
@@ -81,6 +81,7 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_bindir}/createhdf
 %attr(755,root,root) %{_bindir}/fmfconv
 %attr(755,root,root) %{_bindir}/listbasic
+%attr(755,root,root) %{_bindir}/mdrlist
 %attr(755,root,root) %{_bindir}/profile2map
 %attr(755,root,root) %{_bindir}/raw2hdf
 %attr(755,root,root) %{_bindir}/rzxcheck
@@ -99,6 +100,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/man1/fmfconv.1*
 %{_mandir}/man1/fuse-utils.1*
 %{_mandir}/man1/listbasic.1*
+%{_mandir}/man1/mdrlist.1*
 %{_mandir}/man1/profile2map.1*
 %{_mandir}/man1/raw2hdf.1*
 %{_mandir}/man1/rzxcheck.1*
